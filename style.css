@@ -4,3 +4,23 @@
 @media(max-width:740px){html{scroll-padding-top:72px}.nav{min-height:66px;position:relative}.menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px}.menu-toggle span{height:2px;width:23px;background:var(--ink);display:block;border-radius:2px}.nav nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--paper);border:1px solid var(--line);padding:17px;border-radius:0 0 13px 13px;box-shadow:0 16px 20px #14252d15;flex-direction:column;align-items:stretch;gap:10px}.nav nav.open{display:flex}.nav nav a{padding:9px 12px}.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding:45px 0 50px}.hero h1{font-size:clamp(2.7rem,10vw,4.8rem)}.portrait-frame{max-width:450px;width:100%;justify-self:center}.portrait-surface{aspect-ratio:1.15/1}.hero-meta{font-size:.77rem}.proof-grid{grid-template-columns:repeat(2,1fr);gap:21px 14px}.proof-grid>div{padding:3px 10px}.proof-grid>div:nth-child(odd){border-left:0;padding-left:0}.proof p{font-size:.84rem}.proof .data-note{margin-top:20px}.section-head,.feature,.case-grid,.feedback-grid,.contact-grid{grid-template-columns:1fr;gap:22px}.section-head>p{justify-self:start;max-width:580px}.section-head{margin-bottom:23px}.section{padding:58px 0}.feature{padding:20px}.case-grid{margin-top:19px}.case-content{padding:22px}.case-visual{height:235px}.expertise-grid,.more-grid{grid-template-columns:1fr 1fr;gap:12px}.expertise-grid article,.more-grid article{padding:18px}.more-grid article:last-child{grid-column:1/-1}.cert-grid,.demo-grid{grid-template-columns:1fr 1fr}.review-feature{padding:26px}.review-card{padding:20px}.contact{padding:56px 0}.footer-grid{flex-direction:column;gap:8px}}
 @media(max-width:420px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:2.8rem}.lead{font-size:1rem}.button{padding:12px 14px;gap:9px}.hero .actions{gap:8px}.expertise-grid,.more-grid,.cert-grid,.demo-grid{grid-template-columns:1fr}.diagram{padding:11px}.branch-grid{gap:6px}.local{padding:7px;gap:5px;font-size:.7rem}.node-icon{flex-basis:24px;height:24px}.flow-node small{font-size:.5rem}.check{font-size:.68rem}.qa-title{font-size:.87rem}.review-feature blockquote{font-size:1.55rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+/* Genuine source evidence: flattened, permanently redacted screenshot crops. */
+.evidence-section{border-top:1px solid var(--line);background:#f5f7f3}
+.evidence-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.evidence-stats>div{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px 19px}
+.evidence-stats b{display:block;color:var(--accent);font-family:Manrope,Arial,sans-serif;font-size:2.15rem;letter-spacing:-.05em;line-height:1.1}
+.evidence-stats span{display:block;color:var(--muted);font-size:.82rem;margin-top:6px}
+.evidence-note{font-size:.82rem;line-height:1.55;margin-bottom:24px}
+.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.evidence-grid figure,.testimonial-evidence figure{margin:0;border:1px solid var(--line);border-radius:16px;background:white;overflow:hidden;min-width:0}
+.evidence-grid figure>a,.testimonial-evidence figure>a{display:block;padding:12px;background:#f8faf7}
+.evidence-grid img{width:100%;height:auto;border:1px solid #e3e9e3;border-radius:8px}
+.evidence-grid figcaption{padding:13px 16px 17px;display:flex;flex-direction:column;gap:2px}
+.evidence-grid figcaption strong{font-size:.96rem}.evidence-grid figcaption span{color:var(--muted);font-size:.77rem}
+.evidence-grid a:hover,.testimonial-evidence a:hover{background:#e1eee3}
+.source-heading{margin-top:35px;font-size:1.65rem}.source-caption{margin:9px 0 17px;font-size:.9rem;max-width:750px}
+.testimonial-evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.testimonial-evidence img{width:auto;max-width:100%;margin:auto;max-height:510px}
+.testimonial-evidence figcaption{padding:13px 14px;font-size:.79rem;color:var(--muted);font-weight:600}
+@media(max-width:740px){.evidence-stats{grid-template-columns:1fr 1fr}.evidence-grid,.testimonial-evidence{grid-template-columns:1fr}.testimonial-evidence img{max-height:none;width:auto}.nav nav{gap:10px}}
