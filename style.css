@@ -33,3 +33,15 @@
 .template-count-proof{grid-column:1/-1}.template-count-proof>a>img{max-width:840px;margin:auto}
 
 .iterable-proof{background:#f6f8f2;border-top:1px solid var(--line)}.iterable-subheading{margin:24px 0 13px;font-size:1.35rem}.iterable-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.iterable-grid figure>a{height:168px;display:flex;align-items:center;justify-content:center;padding:9px}.iterable-grid img{height:100%;width:100%;object-fit:contain}.iterable-grid figcaption{padding:10px 14px}.slack-proof{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center}.slack-proof figcaption{padding:20px}.nav nav{gap:18px}@media(max-width:740px){.iterable-grid{grid-template-columns:1fr}.iterable-grid figure>a{height:auto;max-height:300px}.iterable-grid img{height:auto;max-height:280px}.slack-proof{grid-template-columns:1fr}.nav nav{gap:10px}}
+
+/* Full, genuine Braze previews */
+.braze-full-proof{background:#f4f7f4}
+.full-canvas-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.full-canvas-grid figure>a{display:flex;align-items:center;justify-content:center;min-height:210px}
+.full-canvas-grid img{width:100%;height:auto}
+.full-email-grid{align-items:start}
+.full-email-scroll{max-height:590px;overflow:auto;padding:14px;background:#e9efea;overscroll-behavior:contain}
+.full-email-scroll img{width:min(100%,600px);height:auto;display:block;margin:auto;border-radius:3px}
+.full-view-link{display:inline-block;color:#1e6450;font-weight:700;margin-top:10px;font-size:.82rem;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:920px){.full-canvas-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.full-canvas-grid{grid-template-columns:1fr}.full-email-scroll{max-height:465px}}
